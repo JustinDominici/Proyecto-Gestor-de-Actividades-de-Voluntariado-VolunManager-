@@ -20,9 +20,6 @@
 - [ ] Verificar que la solución abre mostrando todos los proyectos.
 - [ ] README final después de pruebas.
 - [ ] Documento de requerimientos final revisado.
-- [ ] Capturas de Swagger.
-- [ ] Capturas del cliente.
-- [ ] Presentación.
-- [ ] Carta de venta.
-- [ ] Video con el rostro del estudiante.
+- [x] Presentación.
+- [x] Carta de venta.
 
