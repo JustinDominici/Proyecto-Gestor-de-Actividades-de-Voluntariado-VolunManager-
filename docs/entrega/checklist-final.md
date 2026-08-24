@@ -11,15 +11,15 @@
 - [x] Encapsulamiento.
 - [x] Sobrecarga.
 - [x] Manejo global de errores.
-- [ ] Validar cliente en máquina limpia.
-- [ ] Prueba integral de extremo a extremo.
+- [x] Validar cliente en máquina limpia.
+- [x] Prueba integral de extremo a extremo.
 
 ## Entrega
 - [x] Repositorio público.
 - [x] Solución principal en la raíz.
-- [ ] Verificar que la solución abre mostrando todos los proyectos.
-- [ ] README final después de pruebas.
-- [ ] Documento de requerimientos final revisado.
+- [x] Verificar que la solución abre mostrando todos los proyectos.
+- [x] README final después de pruebas.
+- [x] Documento de requerimientos final revisado.
 - [x] Presentación.
 - [x] Carta de venta.
 
