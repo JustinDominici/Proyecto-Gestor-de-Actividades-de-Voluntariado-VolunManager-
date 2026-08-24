@@ -57,7 +57,7 @@ El núcleo del dominio (`VolunManager.Domain`) fue diseñado aplicando rigurosam
 - **Métodos abstractos y polimorfismo** — `BaseEntity` declara el método abstracto `ObtenerResumen()`, implementado de manera polimórfica por cada entidad concreta (`Voluntario`, `Jornada`, `Tarea`, etc.) para devolver representaciones únicas (p. ej. nombre completo vs. título de la jornada).
 - **Encapsulamiento** — Las propiedades de las entidades utilizan `private set`. Las mutaciones de estado se realizan exclusivamente a través de métodos de dominio controlados.
 - **Constructores** — Se usan constructores públicos parametrizados para la creación segura de objetos en la lógica de negocio, y constructores protegidos vacíos requeridos por Entity Framework Core.
-- **Sobrecarga (overloading)** — Implementada en `ReporteService`, que ofrece múltiples firmas para `GenerarReporteAsync` (cálculo de horas global vs. cálculo filtrado por rango de fechas).
+- **Sobrecarga (overloading)** — Implementada en `ReporteService`, que ofrece dos firmas de `GenerarReporteHorasAsync` y dos de `GenerarReporteAsistenciaAsync` (cálculo global vs. cálculo filtrado por rango de fechas).
 - **Herencia** — Todas las entidades del modelo heredan de la clase base `BaseEntity`.
 
 ## Requisitos e instalación
