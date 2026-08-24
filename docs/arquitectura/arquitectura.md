@@ -12,8 +12,8 @@ flowchart LR
     DB[(SQL Server)]
     C -->|HTTP/JSON| A
     A --> AP
+    A --> I
     AP --> D
-    AP --> I
     I --> D
     I --> DB
 ```

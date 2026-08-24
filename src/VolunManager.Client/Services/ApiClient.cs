@@ -32,7 +32,7 @@ namespace VolunManager.Client.Services
 
         public async Task<ServiceResult<ReporteHorasDto>> GetReporteHorasAsync(int voluntarioId, DateTime inicio, DateTime fin)
         {
-            var result = await _httpClient.GetFromJsonAsync<ServiceResult<ReporteHorasDto>>($"api/reportes/horas/{voluntarioId}?inicio={inicio:yyyy-MM-dd}&fin={fin:yyyy-MM-dd}");
+            var result = await _httpClient.GetFromJsonAsync<ServiceResult<ReporteHorasDto>>($"api/reportes/horas/{voluntarioId}/rango?fechaInicio={inicio:yyyy-MM-dd}&fechaFin={fin:yyyy-MM-dd}");
             return result ?? new ServiceResult<ReporteHorasDto> { Success = false, Message = "La API devolvió una respuesta vacía." };
         }
 
@@ -44,7 +44,7 @@ namespace VolunManager.Client.Services
 
         public async Task<ServiceResult<ReporteAsistenciaDto>> GetReporteAsistenciaAsync(int jornadaId, DateTime inicio, DateTime fin)
         {
-            var result = await _httpClient.GetFromJsonAsync<ServiceResult<ReporteAsistenciaDto>>($"api/reportes/asistencia/{jornadaId}?inicio={inicio:yyyy-MM-dd}&fin={fin:yyyy-MM-dd}");
+            var result = await _httpClient.GetFromJsonAsync<ServiceResult<ReporteAsistenciaDto>>($"api/reportes/asistencia/{jornadaId}/rango?fechaInicio={inicio:yyyy-MM-dd}&fechaFin={fin:yyyy-MM-dd}");
             return result ?? new ServiceResult<ReporteAsistenciaDto> { Success = false, Message = "La API devolvió una respuesta vacía." };
         }
 
